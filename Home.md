@@ -23,3 +23,6 @@ Welcome to the myStocks_v2 wiki!
 
 ※ JPA에서 스키마 자동 생성 하므로 별도 DB설계 없음.
 ※ 클래스 설계도 없음
+
+# 구현
+1. [구현결과 화면](https://github.com/mintaeho/myStocks_v2/wiki/%EA%B5%AC%ED%98%84%EA%B2%B0%EA%B3%BC-%ED%99%94%EB%A9%B4)
